@@ -64,6 +64,11 @@
     "@jridgewell/resolve-uri" "^3.0.3"
     "@jridgewell/sourcemap-codec" "^1.4.10"
 
+"@jup-ag/api@^6.0.45":
+  version "6.0.45"
+  resolved "https://registry.yarnpkg.com/@jup-ag/api/-/api-6.0.45.tgz#48a9ea17d3ab25a65453cf6bd15346db6b4395cc"
+  integrity sha512-HUtXkanAuo8EIjiem+GYdPlh1aH4o669pMhhr/szEtDRW/f9HMeQ9uP8Eo8sYWbaWkVCpfIpun1Fk/qeU1Qgcw==
+
 "@noble/curves@^1.4.2":
   version "1.9.7"
   resolved "https://registry.yarnpkg.com/@noble/curves/-/curves-1.9.7.tgz#79d04b4758a43e4bca2cbdc62e7771352fa6b951"
